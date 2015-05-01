@@ -35,7 +35,7 @@ Step 3 - Write Some Text
 
 Replace `<!-- INSERT YOUR TEXT HERE -->` with the following lines. 
 
-```
+```HTML
 <h2>My First Title</h2>
 <section>
 	<p>My first paragraph.</p>
