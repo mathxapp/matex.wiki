@@ -42,7 +42,7 @@ Replace `<!-- INSERT YOUR TEXT HERE -->` with the following lines.
 </section>
 ```
 
-See the [Syntax](Link) page for details pertaining to MaTeX's formatting syntax.
+See the [Syntax](https://github.com/mathxapp/matex/wiki/Syntax) page for details pertaining to MaTeX's formatting syntax.
 
 Step 4 - Save the HTML file
 ---
