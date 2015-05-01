@@ -11,7 +11,7 @@ MaTeX is used in HTML file which can be edited by using regular text editors suc
 * Windows
  * Notepad++
 
-Step 2 - Using MaTeX
+Step 2 - File
 ---
 
 When MaTeX processes an HTML file, it expects it to follow a certain structure. Copy and past the following lines into your text editor:
