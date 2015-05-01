@@ -16,12 +16,13 @@ Step 2 - File
 
 When MaTeX processes an HTML file, it expects it to follow a certain structure. Copy and past the following lines into your text editor:
 
-```
+```HTML
 <!DOCTYPE HTML>
 <html>
 	<head>
 		<meta charset="utf-8">
-		<script src="loader.js"></script>
+		<!-- Change this to loader.js to use into Mathx or MaTeX.app  -->
+        <script src="http://www.mathxapp.com/matex/loader.js"></script>
 	</head>
 	<body>
 		<!-- INSERT YOUR TEXT HERE -->
