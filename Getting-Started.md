@@ -53,4 +53,4 @@ Step 4 - Save the HTML file
 Step 5 - Go!
 ---
 
-At this point, everything's in place for you to start using MaTeX.
+At this point, everything's in place for you to start using MaTeX. Download template.
