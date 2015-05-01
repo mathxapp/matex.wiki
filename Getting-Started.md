@@ -8,8 +8,12 @@ MaTeX is used in HTML file which can be edited by using regular text editors suc
 * Mac
  * [Textastic](https://itunes.apple.com/be/app/textastic/id572491815?mt=12)
  * [Sublime Text](http://www.sublimetext.com)
+ * [Brackets](http://brackets.io)
 * Windows
  * Notepad++
+* Universal
+ * [Atom](https://atom.io)
+ * [Visual Studio Code](https://code.visualstudio.com)
 
 Step 2 - File
 ---
