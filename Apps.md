@@ -1,6 +1,6 @@
 # Apps known to be using MaTeX
 
-Please change `<script src="http://matex.mathxapp.com/loader.js"></script> to `<script src="loader.js"></script>` to use MaTeX locally.
+Please change `<script src="http://matex.mathxapp.com/loader.js"></script>` to `<script src="loader.js"></script>` to use MaTeX locally.
 
 * iOS
  * [MathX]()
